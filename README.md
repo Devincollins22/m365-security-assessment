@@ -30,6 +30,8 @@ flowchart LR
 3. **Fix.** I only changed settings that were low risk, easy to undo, and couldn't lock anyone out. For each one, a script saved the old value, made one change, and read the setting back.
 4. **Rescan.** I ran both tools again.
 
+I used Claude Code to help combine results and write the scripts. I approved every change and ran the scripts myself.
+
 Details: [how I worked](docs/how-i-worked.md).
 
 ## Results
@@ -48,6 +50,16 @@ Details: [how I worked](docs/how-i-worked.md).
 | Before | 74 | 41 | 449 | 25 | 330 |
 | After | **83** | **32** | 449 | 25 | 330 |
 
+**Before (64%)**
+
+![Maester report before the fixes: 64% of scored tests passed, 74 passed, 41 failed, 7 high severity.](images/maester-before-summary.png)
+
+**After (72%)**
+
+![Maester report after the fixes: 72% of scored tests passed, 83 passed, 32 failed, 7 high severity.](images/maester-after-summary.png)
+
+*Company name replaced in the screenshots. Numbers are unchanged.*
+
 - **Why ScubaGear didn't change:** all of today's fixes were settings that Maester checks and ScubaGear doesn't. ScubaGear's 24 fails are the same 24 as before. 13 of them need a higher license (see below).
 - **High-severity Maester fails stayed at 7.** All 8 fixes were medium- or low-severity settings. The 7 high-severity fails need one of these:
   - a paid license (2 tests)
@@ -64,7 +76,7 @@ Full numbers: [docs/results.md](docs/results.md).
 
 | Fix | Problem | Why it matters | What I changed |
 |---|---|---|---|
-| [Join by email](fixes/03-join-by-email-validation.md) | People with an email address at the company's domain could add themselves to the account just by verifying that email. | Strangers could get a foothold without an invite. | Turned it off. |
+| [Join by email](fixes/03-join-by-email-validation.md) | People with an email address at the company's domain could add themselves to the account just by verifying that email. | Someone with a company email address could get in without an admin approving it. | Turned it off. |
 | [Self-service sign-up](fixes/02-self-service-sign-up.md) | Users could sign up for free Microsoft services with their work email. | It creates accounts and data that IT doesn't control. | Turned it off. |
 | [Old MSOnline PowerShell](fixes/07-block-msonline-powershell.md) | A retired admin tool was still allowed to connect. | Old tools get no security updates and are rarely watched. | Blocked it. |
 | [Temporary Access Pass](fixes/01-temporary-access-pass-one-time.md) | A **Temporary Access Pass** (a short-term sign-in code an admin gives a user) could be used many times. | A leaked pass could be reused until it expired. | Made it one-time use. |
@@ -93,6 +105,6 @@ Full list with reasons: [docs/whats-left.md](docs/whats-left.md).
 README.md          this page
 fixes/             one page per fix, same layout
 docs/              full results, what's left, how I worked, earlier round
-images/            charts
+images/            charts and Maester screenshots
 scripts/           read-only checks and the fix script (no secrets)
 ```

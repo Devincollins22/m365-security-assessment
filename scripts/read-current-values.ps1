@@ -5,7 +5,7 @@ Import-Module "$HOME\Documents\PowerShell\Modules\Microsoft.Graph.Authentication
 "Loaded Microsoft.Graph.Authentication $((Get-Module Microsoft.Graph.Authentication).Version)"
 
 # Read-only scopes (the same kind Maester already uses). Token kept in this window only.
-# If a "Permissions requested / consent" screen appears, CANCEL and tell Claude.
+# If a "Permissions requested / consent" screen appears, CANCEL and check the permissions first.
 Connect-MgGraph -UseDeviceCode -ContextScope Process -NoWelcome -Scopes `
   'Policy.Read.All','Directory.Read.All','OrgSettings-AppsAndServices.Read.All','Policy.Read.DeviceConfiguration'
 
