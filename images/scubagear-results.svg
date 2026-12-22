@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="416" viewBox="0 0 720 416" font-family="Segoe UI, Arial, sans-serif">
+<title>ScubaGear results by scan</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="20" y="38" font-size="24" font-weight="700" fill="#1a1a1a">ScubaGear results by scan</text>
+<text x="20" y="66" font-size="16" fill="#444">Policy checks: pass, warning, fail</text>
+<rect x="20" y="80" width="16" height="16" fill="#2e7d32"/><text x="42" y="94" font-size="16" fill="#1a1a1a">Pass</text>
+<rect x="102" y="80" width="16" height="16" fill="#f9a825"/><text x="124" y="94" font-size="16" fill="#1a1a1a">Warning</text>
+<rect x="211" y="80" width="16" height="16" fill="#c62828"/><text x="233" y="94" font-size="16" fill="#1a1a1a">Fail</text>
+<text x="138" y="149.0" font-size="18" font-weight="600" text-anchor="end" fill="#1a1a1a">Dec 16</text>
+<rect x="150.0" y="120" width="114.7" height="46" fill="#2e7d32"/>
+<text x="207.4" y="149.0" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">21</text>
+<rect x="264.7" y="120" width="180.3" height="46" fill="#f9a825"/>
+<text x="354.9" y="149.0" font-size="18" font-weight="700" text-anchor="middle" fill="#1a1a1a">33</text>
+<rect x="445.1" y="120" width="234.9" height="46" fill="#c62828"/>
+<text x="562.5" y="149.0" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">43</text>
+<text x="138" y="221.0" font-size="18" font-weight="600" text-anchor="end" fill="#1a1a1a">Dec 18</text>
+<rect x="150.0" y="192" width="229.5" height="46" fill="#2e7d32"/>
+<text x="264.7" y="221.0" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">42</text>
+<rect x="379.5" y="192" width="169.4" height="46" fill="#f9a825"/>
+<text x="464.2" y="221.0" font-size="18" font-weight="700" text-anchor="middle" fill="#1a1a1a">31</text>
+<rect x="548.9" y="192" width="131.1" height="46" fill="#c62828"/>
+<text x="614.4" y="221.0" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">24</text>
+<text x="138" y="293.0" font-size="18" font-weight="600" text-anchor="end" fill="#1a1a1a">Dec 22</text>
+<rect x="150.0" y="264" width="229.5" height="46" fill="#2e7d32"/>
+<text x="264.7" y="293.0" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">42</text>
+<rect x="379.5" y="264" width="169.4" height="46" fill="#f9a825"/>
+<text x="464.2" y="293.0" font-size="18" font-weight="700" text-anchor="middle" fill="#1a1a1a">31</text>
+<rect x="548.9" y="264" width="131.1" height="46" fill="#c62828"/>
+<text x="614.4" y="293.0" font-size="18" font-weight="700" text-anchor="middle" fill="#ffffff">24</text>
+<text x="20" y="392" font-size="14" fill="#555">Each scan also had 8 N/A and 4 error rows (not shown). Source: ScubaGear 2.0.0 reports.</text></svg>
