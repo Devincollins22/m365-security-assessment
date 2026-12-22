@@ -1,6 +1,6 @@
 # Round 1 (Dec 16 to Dec 18): ScubaGear only
 
-Before this project, I ran ScubaGear alone on the same test account and fixed Teams, SharePoint and guest settings.
+In the first round, I ran ScubaGear alone on this test account and fixed Teams, SharePoint and guest settings.
 
 | Scan | Pass | Warning | Fail |
 |---|---|---|---|
